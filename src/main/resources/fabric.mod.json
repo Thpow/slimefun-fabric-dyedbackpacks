@@ -1,0 +1,14 @@
+{
+	"schemaVersion": 1,
+	"id": "slimefun-dyedbackpacks",
+	"version": "0.1.0+26.3",
+	"name": "Slimefun DyedBackpacks (Fabric)",
+	"description": "Dye your backpacks in all 16 colors. Data addon for slimefun-fabric core, MC 26.3.",
+	"authors": ["Slimefun addon authors / port by Devin"],
+	"license": "GPL-3.0",
+	"environment": "*",
+	"depends": {
+		"slimefun": "*",
+		"minecraft": "26.3"
+	}
+}

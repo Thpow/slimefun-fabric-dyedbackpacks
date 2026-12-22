@@ -1,0 +1,15 @@
+plugins {
+	id 'java'
+}
+
+version = '0.1.0+26.3'
+group = 'com.slimefun.fabric'
+
+// Data-only addon: the jar is just fabric.mod.json + slimefun-addon.json,
+// discovered on the classpath by slimefun-fabric core at startup.
+processResources {
+	inputs.property "version", version
+	filesMatching("fabric.mod.json") {
+		expand "version": version
+	}
+}
